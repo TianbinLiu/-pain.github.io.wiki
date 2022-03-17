@@ -1,0 +1,1 @@
+Welcome to Team Pain's Wiki!
